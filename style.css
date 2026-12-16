@@ -1,1 +1,42 @@
+* { box-sizing: border-box; }
 
+body {
+  margin: 0;
+  background: #eef2ff;
+  color: #17213b;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+main {
+  max-width: 42rem;
+  margin: 1rem auto;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 1rem;
+}
+
+label { display: block; margin-top: 1rem; font-weight: 700; }
+
+input, textarea, button {
+  min-height: 44px;
+  padding: .65rem;
+  border: 1px solid #56637a;
+  border-radius: .45rem;
+  font: inherit;
+}
+
+input, textarea { width: 100%; }
+textarea { resize: vertical; }
+
+button { background: #3431a5; color: white; cursor: pointer; }
+button:disabled { cursor: wait; }
+
+:focus-visible { outline: 3px solid #3431a5; outline-offset: 3px; }
+
+#messages p {
+  padding: .75rem;
+  background: #eef2ff;
+  border-radius: .5rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
