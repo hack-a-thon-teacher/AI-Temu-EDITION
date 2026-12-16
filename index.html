@@ -1,1 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Chat</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>AI Chat</h1>
+    <p>Enter your access code, then send a message. Chat history clears when you reload.</p>
 
+    <label for="code">Access code</label>
+    <input id="code" type="password" maxlength="256" autocomplete="off" required form="chat">
+
+    <section id="messages" role="log" aria-label="Conversation"></section>
+
+    <form id="chat">
+      <label for="message">Your message</label>
+      <textarea id="message" rows="3" maxlength="2000" required></textarea>
+      <button id="send" type="submit">Send</button>
+    </form>
+    <p id="status" role="status"></p>
+  </main>
+</body>
+</html>
